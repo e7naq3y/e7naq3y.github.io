@@ -5,7 +5,7 @@
 ## VRChat worlds by Alston Anjie
 The story worlds are voiced and subtitled in Japanese, Chinese, English and Korean, on PC, Quest and iOS, with music composed by Alston Anjie. Total 147,983 visits and 7,681 favorites across seven worlds as of 2027-01-02.
 
-- [Typhoon Hut / 台风小屋 / 台風の小屋 / 태풍 오두막](https://e7naq3y.github.io/worlds/typhoon-hut/): released 2027-01-01, a storm, scenery and music puzzle world; PC only for now.
+- [Typhoon Cabin / 台风小屋 / 台風の小屋 / 태풍 오두막](https://e7naq3y.github.io/worlds/typhoon-hut/): released 2027-01-01, a storm, scenery and music puzzle world; PC, Quest, Android and iOS.
 - [She Lied to Me / 她骗了我 / 彼女に騙された](https://e7naq3y.github.io/worlds/she-lied-to-me/): released 2026-12-11, 62,965 visits.
 - [Love, Sincere and Eternal / 真挚的永恒与爱 / 真摯なる永遠と愛](https://e7naq3y.github.io/worlds/love-sincere-and-eternal/): released 2026-11-15, based on a true story; 16-track soundtrack on Spotify and Apple Music.
 - [Underworld · Puppet Strings / 地府·提线 / 冥府・操り糸](https://e7naq3y.github.io/worlds/underworld-puppet-strings/): released 2026-10-27, Chinese folk horror puzzle.
